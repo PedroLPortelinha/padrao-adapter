@@ -1,0 +1,6 @@
+padroesestruturais\adapter\ArquivoJson.class
+padroesestruturais\adapter\JsonLeitorAdapter.class
+padroesestruturais\adapter\ArquivoXml.class
+padroesestruturais\adapter\XmlLeitorAdapter.class
+padroesestruturais\adapter\Editor.class
+padroesestruturais\adapter\ILeitor.class
